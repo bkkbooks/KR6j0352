@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR6j0352/v1
+canonical_location: https://kanripo.org/bkk/KR6j0352/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說一切諸如來心光明加持普賢菩薩延命金剛最勝陀羅尼經
+  identifiers:
+    alt_id:
+    - T20n1136
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1136.xml
+    old_id: T20n1136
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0352_000.yaml, hash: 'sha256:ea54240df9e4bc2e3d9f4aee00d3c29d68991a0275d91502a3a103b174ef3d67'}
+  - {seq: 1, filename: KR6j0352_001.yaml, hash: 'sha256:78d9ccabe01b5e3c70150e60c0b069acee97c1e678ed2743ac9600ae043e9d5c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0352_001.markers.yaml, hash: 'sha256:21dc46a257fb0cf0df6fcda2dc124b157f7903b36811dea913a137ed3711c591'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0352_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1439
+  label: '佛說一切諸如來心光明加持普
+
+    賢菩薩延命金剛最勝陀羅尼經'
+  type: juan
+  level: 1
+hash: sha256:ba029d8d56c4e4d92b7e05cb3e40878b29f09190f7a7243afea9327eec88ad44
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
