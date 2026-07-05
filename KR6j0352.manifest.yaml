@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0352_000.yaml, hash: 'sha256:ea54240df9e4bc2e3d9f4aee00d3c29d68991a0275d91502a3a103b174ef3d67'}
-  - {seq: 1, filename: KR6j0352_001.yaml, hash: 'sha256:78d9ccabe01b5e3c70150e60c0b069acee97c1e678ed2743ac9600ae043e9d5c'}
+  - {seq: 1, filename: KR6j0352_001.yaml, hash: 'sha256:bcbd5c2cf1db7fc7b8dc8f54b8d5c8c109e1150a4d14c184a12206ad7a18c608'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0352_001.markers.yaml, hash: 'sha256:21dc46a257fb0cf0df6fcda2dc124b157f7903b36811dea913a137ed3711c591'}
+  - {seq: 0, role: markers, filename: assets/KR6j0352_000.markers.yaml, hash: 'sha256:5883238ed40f4791e558e78a3b095a1ba7ca00007f3079669d39a10063bec859'}
+  - {seq: 1, role: markers, filename: assets/KR6j0352_001.markers.yaml, hash: 'sha256:34e01c1780daefd9779913dc13632ffb708840b35f839893dde29cc6ccf43c33'}
 table_of_contents:
 - ref:
     seq: 1
@@ -33,9 +34,6 @@ table_of_contents:
     賢菩薩延命金剛最勝陀羅尼經'
   type: juan
   level: 1
-hash: sha256:ba029d8d56c4e4d92b7e05cb3e40878b29f09190f7a7243afea9327eec88ad44
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:393fc04a688a43692f85c556fa6b52cdac55fca57831310bf2c5b0ecd02935ce
 editions:
 - short: T
