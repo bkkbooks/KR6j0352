@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0352/v1
 canonical_location: https://kanripo.org/bkk/KR6j0352/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說一切諸如來心光明加持普賢菩薩延命金剛最勝陀羅尼經
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0352_000.yaml, hash: 'sha256:ea54240df9e4bc2e3d9f4aee00d3c29d68991a0275d91502a3a103b174ef3d67'}
-  - {seq: 1, filename: KR6j0352_001.yaml, hash: 'sha256:bcbd5c2cf1db7fc7b8dc8f54b8d5c8c109e1150a4d14c184a12206ad7a18c608'}
+  - {seq: 1, filename: KR6j0352_001.yaml, hash: 'sha256:8997b191b664909b61e61497d433e42572809525bb07c31d89f3e4d7c9dc5a5d'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0352_000.markers.yaml, hash: 'sha256:5883238ed40f4791e558e78a3b095a1ba7ca00007f3079669d39a10063bec859'}
-  - {seq: 1, role: markers, filename: assets/KR6j0352_001.markers.yaml, hash: 'sha256:34e01c1780daefd9779913dc13632ffb708840b35f839893dde29cc6ccf43c33'}
+  - {seq: 1, role: markers, filename: assets/KR6j0352_001.markers.yaml, hash: 'sha256:23ee0a8c5518848918f7b74c7c3cee366a2978c46167262327a49815683cbcc3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -34,6 +34,9 @@ table_of_contents:
     賢菩薩延命金剛最勝陀羅尼經'
   type: juan
   level: 1
-hash: sha256:393fc04a688a43692f85c556fa6b52cdac55fca57831310bf2c5b0ecd02935ce
+hash: sha256:a710b57339a44e84216ced6fef0496f2d6712aaaaa10e4462fa10983cafc3e3c
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
